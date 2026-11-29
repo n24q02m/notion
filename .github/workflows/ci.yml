@@ -119,21 +119,17 @@ jobs:
         with:
           python-version: "3.13"
 
-      # Socket Firewall wraps the Linux install, matching the repo-bootstrap TypeScript
-      # template (sfw bun install). Windows and macOS rows install without it.
+      # Socket Firewall wraps the install on every row, matching the repo-bootstrap
+      # TypeScript template (sfw bun install). The action ships sfw for Linux, macOS and
+      # Windows; bash gives the Windows row the same command line.
       - name: Set up Socket Firewall
-        if: matrix.os == 'ubuntu-latest'
         uses: SocketDev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
         with:
           mode: firewall
 
       - name: Install dependencies (Socket Firewall)
-        if: matrix.os == 'ubuntu-latest'
+        shell: bash
         run: sfw bun install --frozen-lockfile
-
-      - name: Install dependencies
-        if: matrix.os != 'ubuntu-latest'
-        run: bun install --frozen-lockfile
 
       - name: Test SessionStart hook
         run: uv run --with pytest==9.0.3 python -m pytest hooks/tests -q
@@ -233,6 +229,49 @@ jobs:
           scan-args: |-
             --recursive
             ./
+
+  scorecard:
+    name: OpenSSF Scorecard
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+          disable-telemetry: true
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Keep publish_results: false inside two-file ci.yml because api.scorecard.dev
+      # rejects workflows carrying top-level env:, other id-token: write jobs (Codecov),
+      # or ARM runners; SARIF upload to Code Scanning + artifact preserve all checks.
+      - name: Run OpenSSF Scorecard
+        uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5 # v2.6.0
+        with:
+          results_file: results.sarif
+          results_format: sarif
+          publish_results: false
+
+      - name: Upload Scorecard SARIF
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: scorecard-sarif
+          path: results.sarif
+          retention-days: 5
+
+      - name: Upload Scorecard to Code Scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
+        with:
+          sarif_file: results.sarif
 
   lint-and-test-summary:
     name: Lint, Test & Build (ubuntu-latest)
