@@ -2,6 +2,26 @@
 
 <!-- version list -->
 
+## v2.47.1-beta.3 (2026-11-29)
+
+### Bug Fixes
+
+- Install the npm publish tree through Socket Firewall
+  ([#1395](https://github.com/n24q02m/notion/pull/1395),
+  [`aa287fa`](https://github.com/n24q02m/notion/commit/aa287fadde1389d3bf1748764db9bcfe563b2f7f))
+
+- Run Socket Firewall on every CI row and add the Scorecard job
+  ([#1393](https://github.com/n24q02m/notion/pull/1393),
+  [`1ec63c2`](https://github.com/n24q02m/notion/commit/1ec63c2be97a3c813c93d23bba9cd2f3f90adf3b))
+
+- Run the SessionStart hook test through Socket Firewall
+  ([#1394](https://github.com/n24q02m/notion/pull/1394),
+  [`257f804`](https://github.com/n24q02m/notion/commit/257f804cb56d5dc14a21c891250c1942e9da0aa7))
+
+- **deps**: Lock file maintenance ([#1392](https://github.com/n24q02m/notion/pull/1392),
+  [`8619999`](https://github.com/n24q02m/notion/commit/8619999646a0c2707b2a4427c0945219a9845daf))
+
+
 ## v2.47.1-beta.2 (2026-11-28)
 
 ### Bug Fixes
