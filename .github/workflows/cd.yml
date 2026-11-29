@@ -204,6 +204,8 @@ jobs:
       # The list must be a folded block (`>`): the harden-runner agent splits the
       # input on spaces only, so a literal block (`|`) reads as a single endpoint and
       # every other host is blocked (CD run 46146408296, bun install refused).
+      # firewall-api.socket.dev is where Socket Firewall checks each package that
+      # bun install fetches; the GitHub hosts in the list serve the sfw binary.
       - name: Harden Runner
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
         with:
@@ -220,6 +222,7 @@ jobs:
             bun.sh:443
             nodejs.org:443
             registry.npmjs.org:443
+            firewall-api.socket.dev:443
             fulcio.sigstore.dev:443
             rekor.sigstore.dev:443
             timestamp.sigstore.dev:443
@@ -236,7 +239,12 @@ jobs:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
 
-      - run: bun install --frozen-lockfile
+      - name: Set up Socket Firewall
+        uses: SocketDev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
+        with:
+          mode: firewall
+
+      - run: sfw bun install --frozen-lockfile
 
       - run: bun run build
       # npm ignores bun.lock: pin the published dependency tree to it, so an
@@ -316,7 +324,11 @@ jobs:
           EOF
           head -8 package.json
 
-      - run: bun install --frozen-lockfile
+      - name: Set up Socket Firewall
+        uses: SocketDev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
+        with:
+          mode: firewall
+      - run: sfw bun install --frozen-lockfile
       - run: bun run build
       # A build that compiles test files into the published directory ships them in
       # the tarball, and CD stays green. List what `npm publish` would pack and stop
