@@ -131,8 +131,10 @@ jobs:
         shell: bash
         run: sfw bun install --frozen-lockfile
 
+      # uv downloads pytest from PyPI here, so this runs through Socket Firewall too.
       - name: Test SessionStart hook
-        run: uv run --with pytest==9.0.3 python -m pytest hooks/tests -q
+        shell: bash
+        run: sfw uv run --with pytest==9.0.3 python -m pytest hooks/tests -q
 
       - name: Run Biome check
         run: bun run check
