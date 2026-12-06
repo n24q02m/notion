@@ -61,9 +61,12 @@
   "dependencies": {
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.4.0",
-    "@n24q02m/hull": "^0.13.0",
+    "@n24q02m/hull": "^0.14.0",
     "@notionhq/client": "^5.32.0",
     "zod": "^4.6.7"
+  },
+  "overrides": {
+    "cross-spawn": ">=7.1.0"
   },
   "trustedDependencies": [
     "esbuild"
