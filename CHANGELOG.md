@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v2.48.0-beta.2 (2026-12-06)
+
+### Bug Fixes
+
+- Use npm-compatible semver range for cross-spawn override
+  ([#1407](https://github.com/n24q02m/notion/pull/1407),
+  [`7f315b3`](https://github.com/n24q02m/notion/commit/7f315b39197c573756635823d126b281de73d1ab))
+
+
 ## v2.48.0-beta.1 (2026-12-06)
 
 ### Bug Fixes
