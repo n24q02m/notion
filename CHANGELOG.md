@@ -2,6 +2,59 @@
 
 <!-- version list -->
 
+## v2.48.0-beta.1 (2026-12-06)
+
+### Bug Fixes
+
+- Bound cross-spawn override below 8.0.0 ([#1406](https://github.com/n24q02m/notion/pull/1406),
+  [`6b06e97`](https://github.com/n24q02m/notion/commit/6b06e97158ef474f9540aa2ddca7f43c2f3685aa))
+
+- Restore bunfig minimumReleaseAgeExcludes parity after cross-spawn lock
+  ([#1399](https://github.com/n24q02m/notion/pull/1399),
+  [`08bc289`](https://github.com/n24q02m/notion/commit/08bc2895e2e00ae0148779f4bd994cdbb735a57e))
+
+- Upgrade cross-spawn to 7.1.0 to resolve GHSA-ghv9-86vm-4v8m
+  ([#1398](https://github.com/n24q02m/notion/pull/1398),
+  [`a4fe3eb`](https://github.com/n24q02m/notion/commit/a4fe3eb20b58e74df6cfa67b4744244d82c6e11f))
+
+- **deps**: Lock file maintenance ([#1401](https://github.com/n24q02m/notion/pull/1401),
+  [`239c33e`](https://github.com/n24q02m/notion/commit/239c33e553f76690c6ca82015c655040ee3ae127))
+
+- **deps**: Lock file maintenance ([#1397](https://github.com/n24q02m/notion/pull/1397),
+  [`ffd00ed`](https://github.com/n24q02m/notion/commit/ffd00ede8285afae16abe6bfe0c2e34a0cef6574))
+
+- **deps**: Update cross-spawn to >=7.1.2 ([#1403](https://github.com/n24q02m/notion/pull/1403),
+  [`f6ce512`](https://github.com/n24q02m/notion/commit/f6ce5125d4732f1f2549dcda5139ac94c267b86f))
+
+- **deps**: Update minor dependencies ([#1389](https://github.com/n24q02m/notion/pull/1389),
+  [`d59be5f`](https://github.com/n24q02m/notion/commit/d59be5f8542e8806f12affa8388172605e8079c3))
+
+- **deps**: Update n24q02m/better-semantic-release action to v1.13.3
+  ([#1396](https://github.com/n24q02m/notion/pull/1396),
+  [`6368639`](https://github.com/n24q02m/notion/commit/6368639c45c015ed9d4a561906b9a56d5235c44e))
+
+- **deps**: Update oven/bun:1-alpine Docker digest to da81667
+  ([#1387](https://github.com/n24q02m/notion/pull/1387),
+  [`6183949`](https://github.com/n24q02m/notion/commit/6183949aca883a26ef17c74d6d7f427f494efbce))
+
+- **deps**: Update patch dependencies ([#1400](https://github.com/n24q02m/notion/pull/1400),
+  [`b3cb7ce`](https://github.com/n24q02m/notion/commit/b3cb7ce8f4b52e3f6fe216fe879219f6a1b5b92f))
+
+### Features
+
+- Apply CICD-2026 Wave 5 hardening and pin better-semantic-release v1.15.0
+  ([#1398](https://github.com/n24q02m/notion/pull/1398),
+  [`a4fe3eb`](https://github.com/n24q02m/notion/commit/a4fe3eb20b58e74df6cfa67b4744244d82c6e11f))
+
+- Bump @n24q02m/hull to ^0.14.0 and override cross-spawn >=7.1.0
+  ([#1402](https://github.com/n24q02m/notion/pull/1402),
+  [`a432259`](https://github.com/n24q02m/notion/commit/a43225996f35fcd9c15850073016eb29d73b36f1))
+
+- **ci**: Harden workflow permissions, checkout credentials, and publish cache
+  ([#1398](https://github.com/n24q02m/notion/pull/1398),
+  [`a4fe3eb`](https://github.com/n24q02m/notion/commit/a4fe3eb20b58e74df6cfa67b4744244d82c6e11f))
+
+
 ## v2.47.1-beta.3 (2026-11-29)
 
 ### Bug Fixes
