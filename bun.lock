@@ -7,8 +7,8 @@
       "dependencies": {
         "@modelcontextprotocol/node": "^2.1.2",
         "@modelcontextprotocol/server": "^2.4.0",
-        "@n24q02m/hull": "^0.12.0",
-        "@notionhq/client": "^5.31.1",
+        "@n24q02m/hull": "^0.13.0",
+        "@notionhq/client": "^5.32.0",
         "zod": "^4.6.7",
       },
       "devDependencies": {
@@ -133,11 +133,11 @@
 
     "@modelcontextprotocol/server": ["@modelcontextprotocol/server@2.4.0", "", { "dependencies": { "@modelcontextprotocol/core": "2.4.0", "zod": "^4.2.0" } }, "sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q=="],
 
-    "@n24q02m/hull": ["@n24q02m/hull@0.12.0", "", { "dependencies": { "@modelcontextprotocol/node": "^2.1.2", "@modelcontextprotocol/server": "^2.4.0", "better-sqlite3": "^13.0.3", "env-paths": "^4.0.0", "smol-toml": "^1.9.0", "zod": "^4.2.0" } }, "sha512-u+8LVQOM3ag6/jORweKdsp9mSw0XrFUi599mcuA9oAVIAkhgh+9hXjnX+IlrClrzqjlVv4iS4aSsbkjqbTPkBg=="],
+    "@n24q02m/hull": ["@n24q02m/hull@0.13.0", "", { "dependencies": { "@modelcontextprotocol/node": "^2.1.2", "@modelcontextprotocol/server": "^2.4.0", "better-sqlite3": "^13.0.3", "env-paths": "^4.0.0", "smol-toml": "^1.9.0", "zod": "^4.6.7" } }, "sha512-bOpO9P1feXWulpg1GLWymfMdyQHGG6WvkQwsau8kiJa5zkMmpMNQu4tS3DTdsvK66wTprqa1e8RoVLCyEjhp5A=="],
 
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.2.6", "", { "dependencies": { "@tybys/wasm-util": "^0.10.3" }, "peerDependencies": { "@emnapi/core": "^1.7.1 || 2.0.0-beta.2", "@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2" } }, "sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw=="],
 
-    "@notionhq/client": ["@notionhq/client@5.31.1", "", {}, "sha512-LuVlgHTkHPZf0LOILKVaDboYOyIXNHP9x2DSMhrJzUJjB7GzWjves1OA+8iqJxn1QPW6OqXdp0sS/z0Vh+JACA=="],
+    "@notionhq/client": ["@notionhq/client@5.32.0", "", {}, "sha512-LyZvKSiynL3Kh8d3iBaRkrvZc7hnYoMHSi53av4tKprLX89tCKdfvnvKsX4Vc+Lu2GyecBqMU0m7LEr6gLlMCA=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.156.0", "", {}, "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="],
 
