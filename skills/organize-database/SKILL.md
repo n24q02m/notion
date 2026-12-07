@@ -53,7 +53,7 @@ Key gotcha: `rich_text` is an ARRAY of text objects, never a plain string.
 ## Migration Pattern
 
 1. **Audit existing content** -- find the pages to organize:
-   - `pages(action="search", query="<topic>")` to locate scattered pages
+   - `workspace(action="search", query="<topic>")` to locate scattered pages
    - Read each page's blocks to understand content structure
    - Identify common fields across pages (these become DB properties)
 

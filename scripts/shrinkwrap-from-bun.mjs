@@ -50,27 +50,30 @@ const bun = readBunLock(join(root, 'bun.lock'))
 const scratch = mkdtempSync(join(tmpdir(), 'shrinkwrap-'))
 try {
   for (const f of ['package.json', 'bun.lock']) copyFileSync(join(root, f), join(scratch, f))
-  run('bun install --frozen-lockfile --ignore-scripts --linker=hoisted --os=* --cpu=*', scratch)
-  run('npm install --package-lock-only --ignore-scripts --no-audit --no-fund', scratch)
+  run('bun install --frozen-lockfile --production --ignore-scripts --linker=hoisted --os=* --cpu=*', scratch)
+  run('npm install --package-lock-only --omit=dev --ignore-scripts --no-audit --no-fund', scratch)
   const lock = JSON.parse(readFileSync(join(scratch, 'package-lock.json'), 'utf8'))
+  if (lock.packages['']?.devDependencies) delete lock.packages[''].devDependencies
 
   const errors = []
-  const devDrift = []
   let prod = 0
   for (const [path, meta] of Object.entries(lock.packages)) {
     if (path === '' || meta.link) continue
+    if (meta.dev) {
+      delete lock.packages[path]
+      continue
+    }
     const name = path.slice(path.lastIndexOf('node_modules/') + 'node_modules/'.length)
     const key = `${name}@${meta.version}`
     const integrity = bun.get(key)
     if (integrity === undefined || (meta.integrity && meta.integrity !== integrity)) {
-      ;(meta.dev ? devDrift : errors).push(key)
+      errors.push(key)
       continue
     }
     meta.resolved = tarballUrl(name, meta.version)
     meta.integrity = integrity
-    if (!meta.dev) prod += 1
+    prod += 1
   }
-  for (const key of devDrift) console.log(`dev-only entry not in bun.lock (not installed for consumers): ${key}`)
   if (errors.length > 0) {
     throw new Error(`runtime packages not pinned by bun.lock: ${errors.join(', ')}`)
   }

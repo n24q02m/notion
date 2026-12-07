@@ -41,7 +41,7 @@ except ImportError:
             sys.exit(2)
         return data
 
-CREDENTIAL_KEYS = ["NOTION_TOKEN"]
+CREDENTIAL_KEYS = ["NOTION_TOKEN", "CLAUDE_PLUGIN_OPTION_NOTION_TOKEN"]
 EXEMPT_SUFFIXES = ("__setup", "__help", "__config")
 
 
@@ -50,16 +50,29 @@ def _is_configured() -> bool:
         if os.environ.get(k):
             return True
     home = os.path.expanduser("~")
-    # `~/.notion/` is the current store. `~/.better-notion/` and
-    # `~/.better-notion-mcp/` are pre-rename layouts kept as read-only accept
-    # paths so an install that has not restarted yet is not nagged.
-    for p in (
-        home + "/.notion/config.json",
-        home + "/.better-notion/config.json",
-        home + "/.better-notion-mcp/config.json",
-        home + "/.config/mcp/config.enc",
-        os.path.join(home, ".config", "mcp", "config.enc"),
-    ):
+    n24_home = os.environ.get("N24Q02M_HOME")
+    candidates = []
+    if n24_home:
+        candidates.extend(
+            (
+                os.path.join(n24_home, "notion", "config.json"),
+                f"{n24_home}/notion/config.json",
+            )
+        )
+    # `~/.n24q02m/notion/` is the unified config dir; `~/.notion/`, `~/.better-notion/`,
+    # and `~/.better-notion-mcp/` are pre-rename/legacy layouts kept as read-only accept paths.
+    candidates.extend(
+        (
+            os.path.join(home, ".n24q02m", "notion", "config.json"),
+            home + "/.n24q02m/notion/config.json",
+            home + "/.notion/config.json",
+            home + "/.better-notion/config.json",
+            home + "/.better-notion-mcp/config.json",
+            home + "/.config/mcp/config.enc",
+            os.path.join(home, ".config", "mcp", "config.enc"),
+        )
+    )
+    for p in candidates:
         if os.path.exists(p):
             return True
     return False
