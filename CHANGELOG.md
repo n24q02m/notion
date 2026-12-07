@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v2.48.1 (2026-12-07)
+
+### Bug Fixes
+
+- Bump @n24q02m/hull to ^0.15.0 to drop better-sqlite3 from lockfile
+  ([#1409](https://github.com/n24q02m/notion/pull/1409),
+  [`6ff560f`](https://github.com/n24q02m/notion/commit/6ff560fb63e4de3715317a68f6a259a415422360))
+
+
 ## v2.48.1-beta.1 (2026-12-07)
 
 ### Bug Fixes
