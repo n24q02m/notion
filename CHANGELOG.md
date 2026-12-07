@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v2.48.1-beta.1 (2026-12-07)
+
+### Bug Fixes
+
+- Exclude devDependencies from shrinkwrap, align Node >=22.13, fix skill params and hook paths
+  ([#1408](https://github.com/n24q02m/notion/pull/1408),
+  [`5d17f7d`](https://github.com/n24q02m/notion/commit/5d17f7d4f9ac2c17df3ff52aad6e18ebf3510940))
+
+
 ## v2.48.0 (2026-12-06)
 
 
