@@ -48,6 +48,24 @@ class TestCheckCredentials(unittest.TestCase):
         mock_exists.side_effect = lambda p: p == "/home/user/.better-notion/config.json"
         self.assertTrue(check_credentials._is_configured())
 
+    @patch.dict(os.environ, {"CLAUDE_PLUGIN_OPTION_NOTION_TOKEN": "secret_opt"}, clear=True)
+    def test_is_configured_plugin_option_token(self):
+        self.assertTrue(check_credentials._is_configured())
+
+    @patch.dict(os.environ, {}, clear=True)
+    @patch("os.path.exists")
+    @patch("os.path.expanduser")
+    def test_is_configured_n24q02m_default_store(self, mock_expanduser, mock_exists):
+        mock_expanduser.return_value = "/home/user"
+        mock_exists.side_effect = lambda p: p == "/home/user/.n24q02m/notion/config.json"
+        self.assertTrue(check_credentials._is_configured())
+
+    @patch.dict(os.environ, {"N24Q02M_HOME": "/custom/n24"}, clear=True)
+    @patch("os.path.exists")
+    def test_is_configured_n24q02m_home_env(self, mock_exists):
+        mock_exists.side_effect = lambda p: p == "/custom/n24/notion/config.json"
+        self.assertTrue(check_credentials._is_configured())
+
     @patch.dict(os.environ, {}, clear=True)
     @patch("os.path.exists")
     def test_not_configured(self, mock_exists):

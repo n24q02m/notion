@@ -9,20 +9,19 @@ argument-hint: "[database name] [what to change]"
 
 Update properties or content across many pages in a database safely.
 
-## Pagination (Critical)
+## Pagination & Querying
 
-Notion returns max 100 results per query. You MUST paginate to process all pages:
+`databases(action="query")` automatically paginates Notion `data_sources.query` under the hood, so you do not pass `page_size` or `start_cursor`. Control query size and response size with `limit`, `max_chars`, and `full`:
 
 ```
-# First query
-databases(action="query", database_id="<id>", filter={...}, page_size=100)
-# Response includes: has_more=true, next_cursor="abc123"
+# Query matching rows (auto-paginated up to limit, if provided)
+databases(action="query", database_id="<id>", filters={...}, limit=200)
 
-# Continue until has_more=false
-databases(action="query", database_id="<id>", filter={...}, page_size=100, start_cursor="abc123")
+# If the serialized response contains `_truncation`, pass `full=true` (or increase `max_chars`)
+databases(action="query", database_id="<id>", filters={...}, full=true)
 ```
 
-Never assume a single query returns all results. Always check `has_more`.
+Never assume a filtered query without `full=true` avoided response-size truncation; inspect `_truncation` when present.
 
 ## Dry-Run Mode
 
