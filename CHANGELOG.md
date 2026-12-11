@@ -2,6 +2,27 @@
 
 <!-- version list -->
 
+## v2.48.2-beta.1 (2026-12-11)
+
+### Bug Fixes
+
+- **deps**: Lock file maintenance ([#1414](https://github.com/n24q02m/notion/pull/1414),
+  [`de803d5`](https://github.com/n24q02m/notion/commit/de803d5dbcb5f36130282f21c643f04c42e8b453))
+
+- **deps**: Lock file maintenance ([#1412](https://github.com/n24q02m/notion/pull/1412),
+  [`271d2b5`](https://github.com/n24q02m/notion/commit/271d2b50dc2e9af225c7c549f8c29ae07e761d5d))
+
+- **deps**: Update astral-sh/setup-uv action to v10.4.1
+  ([#1410](https://github.com/n24q02m/notion/pull/1410),
+  [`5b28c48`](https://github.com/n24q02m/notion/commit/5b28c48a14b498eacb86e2f249b5332c6ac07e50))
+
+- **deps**: Update minor dependencies ([#1411](https://github.com/n24q02m/notion/pull/1411),
+  [`b7c29d6`](https://github.com/n24q02m/notion/commit/b7c29d64fef2774046a8978a84590b0ade798a70))
+
+- **deps**: Update patch dependencies ([#1413](https://github.com/n24q02m/notion/pull/1413),
+  [`2dd7d89`](https://github.com/n24q02m/notion/commit/2dd7d89a36a26eac92566eeb258a04a609dd2d98))
+
+
 ## v2.48.1 (2026-12-07)
 
 ### Bug Fixes
