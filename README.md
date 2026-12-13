@@ -60,8 +60,8 @@ mcp-name: io.github.n24q02m/notion
 - [Trust Model](#trust-model)
 - [License](#license)
 
-<a href="https://glama.ai/mcp/servers/n24q02m/better-notion-mcp">
-  <img width="380" height="200" src="https://glama.ai/mcp/servers/n24q02m/better-notion-mcp/badge" alt="Better Notion MCP server" />
+<a href="https://glama.ai/mcp/servers/n24q02m/notion">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/n24q02m/notion/badge" alt="Better Notion MCP server" />
 </a>
 
 ## Features
@@ -217,10 +217,9 @@ The repo ships a [`smithery.yaml`](smithery.yaml) config for [Smithery](https://
 > **Related plugins from the same author**:
 > - [wet](https://github.com/n24q02m/wet) -- Web search + content extraction
 > - [mnemo](https://github.com/n24q02m/mnemo) -- Persistent AI memory
-> - [imagine-mcp](https://github.com/n24q02m/imagine-mcp) -- Image/video understanding + generation
 > - [email](https://github.com/n24q02m/email) -- Email management
 > - [telegram](https://github.com/n24q02m/telegram) -- Telegram
-> - [better-godot-mcp](https://github.com/n24q02m/better-godot-mcp) -- Godot Engine
+> - [workspace](https://github.com/n24q02m/workspace) -- Google Workspace
 > - [crg](https://github.com/n24q02m/crg) -- Code review knowledge graph
 >
 > All plugins share the same architecture -- install once, learn pattern transfers.
