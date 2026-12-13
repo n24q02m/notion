@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v2.48.3 (2026-12-13)
+
+### Bug Fixes
+
+- Update Glama badge slug and remove archived plugin links
+  ([#1415](https://github.com/n24q02m/notion/pull/1415),
+  [`3a8e70b`](https://github.com/n24q02m/notion/commit/3a8e70b9174760b262342ef0f649e41aa1833657))
+
+
 ## v2.48.2 (2026-12-11)
 
 
