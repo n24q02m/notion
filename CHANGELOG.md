@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v2.48.4 (2026-12-13)
+
+### Bug Fixes
+
+- Upgrade @n24q02m/hull for MCP 2026-07-28 dual-era HTTP support
+  ([#1416](https://github.com/n24q02m/notion/pull/1416),
+  [`9cf7463`](https://github.com/n24q02m/notion/commit/9cf7463a0ffe36ee711994f48343ad508315926a))
+
+
 ## v2.48.3 (2026-12-13)
 
 ### Bug Fixes
