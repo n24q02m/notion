@@ -1,5 +1,18 @@
 language: "en-US"
 reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  auto_incremental_review: true
+  path_filters:
+    - "!**/dist/**"
+    - "!**/build/**"
+    - "!**/*.lock"
+    - "!**/uv.lock"
+    - "!**/bun.lock"
+    - "!**/Cargo.lock"
+    - "!**/go.sum"
+    - "!**/*.min.*"
   auto_review:
     enabled: true
     drafts: false
@@ -9,10 +22,12 @@ reviews:
       - "renovate[bot]"
       - "github-actions[bot]"
       - "devin-ai-integration[bot]"
-  profile: "chill"
-  request_changes_workflow: false
-  high_level_summary: true
-  auto_incremental_review: true
+      - "google-labs-jules[bot]"
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "AGENTS.md"
 issue_enrichment:
   auto_enrich:
     enabled: true
