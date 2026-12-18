@@ -6,7 +6,7 @@
 // not the tree CI tested. This script pins the published tree to bun.lock:
 //   1. In a scratch dir, install exactly bun.lock (hoisted, every os/cpu, no
 //      lifecycle scripts), so node_modules holds the tested versions.
-//   2. Let npm describe that node_modules as a v3 lockfile.
+//   2. Let npm shrinkwrap describe that installed node_modules as a v3 lockfile without querying the registry.
 //   3. Fill resolved/integrity from bun.lock and fail on any non-dev package
 //      whose name@version or integrity is not in bun.lock.
 // Dev-only entries for targets bun never installs (e.g. wasm32 bindings) can
@@ -51,8 +51,8 @@ const scratch = mkdtempSync(join(tmpdir(), 'shrinkwrap-'))
 try {
   for (const f of ['package.json', 'bun.lock']) copyFileSync(join(root, f), join(scratch, f))
   run('bun install --frozen-lockfile --production --ignore-scripts --linker=hoisted --os=* --cpu=*', scratch)
-  run('npm install --package-lock-only --omit=dev --ignore-scripts --no-audit --no-fund', scratch)
-  const lock = JSON.parse(readFileSync(join(scratch, 'package-lock.json'), 'utf8'))
+  run('npm shrinkwrap --ignore-scripts --no-audit --no-fund', scratch)
+  const lock = JSON.parse(readFileSync(join(scratch, 'npm-shrinkwrap.json'), 'utf8'))
   if (lock.packages['']?.devDependencies) delete lock.packages[''].devDependencies
 
   const errors = []
