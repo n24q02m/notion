@@ -2,6 +2,47 @@
 
 <!-- version list -->
 
+## v2.49.0-beta.1 (2026-12-18)
+
+### Bug Fixes
+
+- Generate npm-shrinkwrap from installed bun tree instead of live registry
+  ([#1426](https://github.com/n24q02m/notion/pull/1426),
+  [`ecb8b7d`](https://github.com/n24q02m/notion/commit/ecb8b7d155eb8733e7cd3513d2b9300fb276c7a6))
+
+- **deps**: Lock file maintenance ([#1425](https://github.com/n24q02m/notion/pull/1425),
+  [`3826fea`](https://github.com/n24q02m/notion/commit/3826feab6a063b5f4a368976b58ab7de463a0cb0))
+
+- **deps**: Lock file maintenance ([#1423](https://github.com/n24q02m/notion/pull/1423),
+  [`f2dd53d`](https://github.com/n24q02m/notion/commit/f2dd53d81f739b786b0d282de1c1cd442c2732d8))
+
+- **deps**: Lock file maintenance ([#1419](https://github.com/n24q02m/notion/pull/1419),
+  [`a4ce04c`](https://github.com/n24q02m/notion/commit/a4ce04ce4d9a7ae927138f6c4c26bae877ffc89e))
+
+- **deps**: Update @modelcontextprotocol/client to ^2.5.0
+  ([#1421](https://github.com/n24q02m/notion/pull/1421),
+  [`7319a46`](https://github.com/n24q02m/notion/commit/7319a463c5e16de2f715b4201f3663e004c6d219))
+
+- **deps**: Update github/codeql-action action to v4.39.6
+  ([#1424](https://github.com/n24q02m/notion/pull/1424),
+  [`40104b3`](https://github.com/n24q02m/notion/commit/40104b328a308736c022bd4e6d90818e68c8e38b))
+
+- **deps**: Update minor dependencies ([#1422](https://github.com/n24q02m/notion/pull/1422),
+  [`b8d15f5`](https://github.com/n24q02m/notion/commit/b8d15f5b00e536744e2cdd3c950f252c2fb25245))
+
+- **deps**: Update n24q02m/better-semantic-release action to v1.16.1
+  ([#1417](https://github.com/n24q02m/notion/pull/1417),
+  [`4714137`](https://github.com/n24q02m/notion/commit/4714137c60c725882e1313c336a7a76305adb78b))
+
+- **deps**: Update Node.js to v24.23.0 ([#1418](https://github.com/n24q02m/notion/pull/1418),
+  [`29cce4f`](https://github.com/n24q02m/notion/commit/29cce4ff44c06b7b08698cba28d71baa34f3a856))
+
+### Features
+
+- Sync coderabbit config ([#1420](https://github.com/n24q02m/notion/pull/1420),
+  [`d00f72d`](https://github.com/n24q02m/notion/commit/d00f72d8bb80e9e7cf7c1fae3406aa21973ac8c1))
+
+
 ## v2.48.4 (2026-12-13)
 
 ### Bug Fixes
