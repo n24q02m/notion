@@ -58,6 +58,7 @@ mcp-name: io.github.n24q02m/notion
 - [Security](#security)
 - [Build from Source](#build-from-source)
 - [Trust Model](#trust-model)
+- [Sponsors & Commercial Support](#sponsors--commercial-support)
 - [License](#license)
 
 <a href="https://glama.ai/mcp/servers/n24q02m/notion">
@@ -349,6 +350,12 @@ Credentials are never sent to n24q02m: there is no hosted endpoint.
 | HTTP self-host (`multi`) | `~/.notion/subs/<ns>/config.json` on the server host | File mode 0600 under the server's data dir         | The server operator and anyone with access to that host |
 | HTTP self-host (`token`) | `~/.notion/config.json` on the server host           | File mode 0600 under the server's data dir         | The server operator and anyone with access to that host |
 | stdio (local)            | `~/.notion/config.json`                              | File mode 0600; machine key in `~/.notion/.secret` | Only your OS user                                       |
+
+## Sponsors & Commercial Support
+
+This project is open source under the Apache-2.0 license and free to use. If it saves your team time, consider backing ongoing maintenance via [GitHub Sponsors](https://github.com/sponsors/n24q02m) ($5, $25, $100 monthly, or custom amount).
+
+Need custom MCP integration, self-hosted hardening, or scoped commercial support across `crg`, `email`, `notion`, `wet`, and `skret`? See [Sponsors & Support](https://docs.n24q02m.com/support/) or email [contact@n24q02m.com](mailto:contact@n24q02m.com).
 
 ## License
 
