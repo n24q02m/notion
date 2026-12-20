@@ -61,7 +61,7 @@
   "dependencies": {
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.5.0",
-    "@n24q02m/hull": "^0.15.2",
+    "@n24q02m/hull": "^0.15.3",
     "@notionhq/client": "^5.35.0",
     "zod": "^4.6.7"
   },
@@ -74,10 +74,10 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@modelcontextprotocol/client": "^2.5.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },

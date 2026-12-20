@@ -100,7 +100,7 @@ jobs:
       # BEFORE the real run creates a git tag or GitHub Release. Same action + SHA and
       # same prerelease inputs as the real step, run against the same untouched checkout,
       # so the computed version is identical.
-      - uses: n24q02m/better-semantic-release@162ec2fd69aacfe548bdfb62c0a37a1b764c433e # v1.16.1
+      - uses: n24q02m/better-semantic-release@30be720fa606dd2346e81a1cfafafbf05e5b3dd0 # v1.16.2
         id: dryrun
         with:
           github_token: ${{ steps.app-token.outputs.token }}
@@ -179,7 +179,7 @@ jobs:
           echo "::error::Could not verify whether ${PKG}@${COMPUTED_VERSION} exists on npm: 'npm view' failed without an E404 (likely a transient registry/network error, rate limit, or outage). Refusing to proceed so a genuine collision cannot slip through as a false 'free'. Re-run the release once the registry is reachable. npm output: ${output}"
           exit 1
 
-      - uses: n24q02m/better-semantic-release@162ec2fd69aacfe548bdfb62c0a37a1b764c433e # v1.16.1
+      - uses: n24q02m/better-semantic-release@30be720fa606dd2346e81a1cfafafbf05e5b3dd0 # v1.16.2
         id: release
         with:
           github_token: ${{ steps.app-token.outputs.token }}
