@@ -57,11 +57,7 @@ export interface DeleteBlockResult {
 }
 
 export type BlocksResult =
-  | GetBlockResult
-  | GetBlockChildrenResult
-  | AppendToBlockResult
-  | UpdateBlockResult
-  | DeleteBlockResult
+  GetBlockResult | GetBlockChildrenResult | AppendToBlockResult | UpdateBlockResult | DeleteBlockResult
 
 export interface BlocksInput {
   action: 'get' | 'children' | 'append' | 'update' | 'delete'
