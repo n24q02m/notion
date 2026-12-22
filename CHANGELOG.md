@@ -2,6 +2,35 @@
 
 <!-- version list -->
 
+## v2.50.0-beta.1 (2026-12-22)
+
+### Bug Fixes
+
+- Align commercial support pricing in README with docs.n24q02m.com/support
+  ([#1431](https://github.com/n24q02m/notion/pull/1431),
+  [`2ef958e`](https://github.com/n24q02m/notion/commit/2ef958e0c48340199061d4c715f6d653befe16ab))
+
+- Format BlocksResult for Biome 2.6.11 ([#1430](https://github.com/n24q02m/notion/pull/1430),
+  [`83926b5`](https://github.com/n24q02m/notion/commit/83926b5edf94737cc3ad6cdf81423b234d4fdae0))
+
+- **deps**: Lock file maintenance ([#1429](https://github.com/n24q02m/notion/pull/1429),
+  [`eb75598`](https://github.com/n24q02m/notion/commit/eb7559889d004af4735c6e0f972cda762f3a66b2))
+
+- **deps**: Update patch dependencies ([#1428](https://github.com/n24q02m/notion/pull/1428),
+  [`3bab589`](https://github.com/n24q02m/notion/commit/3bab589a898ba3f3d6e93a55c55bc9abab03fa50))
+
+### Continuous Integration
+
+- Disable SocketDev/action shims on v1.4.0 ([#1432](https://github.com/n24q02m/notion/pull/1432),
+  [`2dddac9`](https://github.com/n24q02m/notion/commit/2dddac91afd2bfb5fe6a2e29cd51f5c11e90e8e2))
+
+### Features
+
+- Add GitHub Sponsors tiers and commercial support CTA
+  ([#1427](https://github.com/n24q02m/notion/pull/1427),
+  [`b869368`](https://github.com/n24q02m/notion/commit/b86936876ac86078d1f6e5a6bcc659ee5d579d78))
+
+
 ## v2.49.0 (2026-12-18)
 
 
