@@ -59,7 +59,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/node": "^2.1.3",
     "@modelcontextprotocol/server": "^2.5.0",
     "@n24q02m/hull": "^0.15.3",
     "@notionhq/client": "^5.35.2",
