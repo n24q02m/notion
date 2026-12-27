@@ -2,6 +2,41 @@
 
 <!-- version list -->
 
+## v2.50.1-beta.1 (2026-12-27)
+
+### Bug Fixes
+
+- **deps**: Lock file maintenance ([#1441](https://github.com/n24q02m/notion/pull/1441),
+  [`c25e9ad`](https://github.com/n24q02m/notion/commit/c25e9ad69d429cffee4d27f1c7515f3d7cf60aa7))
+
+- **deps**: Lock file maintenance ([#1438](https://github.com/n24q02m/notion/pull/1438),
+  [`7b4fd8d`](https://github.com/n24q02m/notion/commit/7b4fd8d8b457bd9b19569538752a7c9ea1eb36a5))
+
+- **deps**: Lock file maintenance ([#1435](https://github.com/n24q02m/notion/pull/1435),
+  [`0fea2fd`](https://github.com/n24q02m/notion/commit/0fea2fd01b9988839f6b1691741116143abf63fd))
+
+- **deps**: Update @modelcontextprotocol/node to ^2.1.3
+  ([#1436](https://github.com/n24q02m/notion/pull/1436),
+  [`c4b9fb0`](https://github.com/n24q02m/notion/commit/c4b9fb04a1552b72d1b9eb5b9886a3d2a6666894))
+
+- **deps**: Update minor dependencies ([#1434](https://github.com/n24q02m/notion/pull/1434),
+  [`0e57673`](https://github.com/n24q02m/notion/commit/0e5767355ebfb560cf6da39896e9b92c613c090b))
+
+- **deps**: Update non-major dev dependencies ([#1437](https://github.com/n24q02m/notion/pull/1437),
+  [`b0242a0`](https://github.com/n24q02m/notion/commit/b0242a0324d5323b4129b392f2e0b568e4a3f8ba))
+
+- **deps**: Update oven/bun:1-alpine Docker digest to 7e14789
+  ([#1439](https://github.com/n24q02m/notion/pull/1439),
+  [`4e96b43`](https://github.com/n24q02m/notion/commit/4e96b435a10de9b59769328d2e57388f10dbdcb4))
+
+- **deps**: Update patch dependencies ([#1433](https://github.com/n24q02m/notion/pull/1433),
+  [`3d906ad`](https://github.com/n24q02m/notion/commit/3d906ad61b8f416f89fa49c5319887bae4a5d314))
+
+- **deps**: Update step-security/harden-runner action to v2.24.1
+  ([#1440](https://github.com/n24q02m/notion/pull/1440),
+  [`3dc0aab`](https://github.com/n24q02m/notion/commit/3dc0aabc60e86cfa5b28672bb29d5b16dd2a7eaa))
+
+
 ## v2.50.0 (2026-12-22)
 
 
