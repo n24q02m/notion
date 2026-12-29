@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v2.50.2-beta.1 (2026-12-29)
+
+### Bug Fixes
+
+- Fast-path cli version flag ([#1442](https://github.com/n24q02m/notion/pull/1442),
+  [`c08e952`](https://github.com/n24q02m/notion/commit/c08e952e286a60a3c2855ae262bce8b595306e84))
+
+
 ## v2.50.1 (2026-12-27)
 
 
