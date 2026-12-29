@@ -9,6 +9,7 @@
  */
 
 import { execFile } from 'node:child_process'
+import { readFileSync } from 'node:fs'
 import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -75,6 +76,17 @@ afterAll(async () => {
 })
 
 describe('the shipped CLI bundle', () => {
+  it.each(['--version', '-V'])('prints notion version quickly for %s without loading heavy deps', async (flag) => {
+    const pkgVersion = (JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf-8')) as { version: string }).version
+    const start = Date.now()
+    const { stdout, code } = await cli([flag])
+    const elapsed = Date.now() - start
+
+    expect(code).toBe(0)
+    expect(stdout.trim()).toBe(`notion ${pkgVersion}`)
+    expect(elapsed).toBeLessThan(2000)
+  })
+
   it('lists a command for every registered tool', async () => {
     const { stdout, code } = await cli(['--help'])
 
