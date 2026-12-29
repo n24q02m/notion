@@ -245,16 +245,16 @@ export async function authCommand(argv: string[]): Promise<number> {
   return 0
 }
 
-// Only execute the CLI if we're the main module and not in a test environment.
-if (isMain(import.meta.url) && process.env.NODE_ENV !== 'test') {
+/**
+ * Runs the Notion CLI entry point with pre-flight data-dir preparation.
+ */
+export function runMain(argv: string[] = process.argv.slice(2)): Promise<void> {
   // Before the CLI parses argv: its built-in `config`, `status` and `doctor`
   // commands and every tool subcommand read the credential store, and a store
-  // written by an earlier release has to move across first. The CLI promise
-  // stays pending for the life of the server, so it is not awaited at module
-  // scope (a top-level await would never settle).
-  void (async () => {
+  // written by an earlier release has to move across first.
+  return (async () => {
     await prepareDataDir()
-    return runCli(process.argv.slice(2), {
+    return runCli(argv, {
       serve,
       version: getPackageVersion(),
       operator: { auth: authCommand }
@@ -268,4 +268,9 @@ if (isMain(import.meta.url) && process.env.NODE_ENV !== 'test') {
       process.exit(1)
     }
   )
+}
+
+// Only execute the CLI if we're the main module and not in a test environment.
+if (isMain(import.meta.url) && process.env.NODE_ENV !== 'test') {
+  void runMain()
 }
