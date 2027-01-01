@@ -2,6 +2,26 @@
 
 <!-- version list -->
 
+## v2.50.3-beta.1 (2027-01-01)
+
+### Bug Fixes
+
+- **deps**: Lock file maintenance ([#1447](https://github.com/n24q02m/notion/pull/1447),
+  [`32787a8`](https://github.com/n24q02m/notion/commit/32787a83699dfd3c8a65176768cdc02393212083))
+
+- **deps**: Lock file maintenance ([#1446](https://github.com/n24q02m/notion/pull/1446),
+  [`b9e77c6`](https://github.com/n24q02m/notion/commit/b9e77c603977243f3f98932d0b342684fa50d2fc))
+
+- **deps**: Lock file maintenance ([#1445](https://github.com/n24q02m/notion/pull/1445),
+  [`02aaafc`](https://github.com/n24q02m/notion/commit/02aaafc6d81058c1a2ac5c58f358d3b9fb96b971))
+
+- **deps**: Update minor dependencies ([#1444](https://github.com/n24q02m/notion/pull/1444),
+  [`9b3ff1a`](https://github.com/n24q02m/notion/commit/9b3ff1a06225461c7c45e57840b2206df29f3a50))
+
+- **deps**: Update patch dependencies ([#1443](https://github.com/n24q02m/notion/pull/1443),
+  [`84ab3e1`](https://github.com/n24q02m/notion/commit/84ab3e11dd8514c673ed2bc8786cc7f8cc67a408))
+
+
 ## v2.50.2 (2026-12-29)
 
 
