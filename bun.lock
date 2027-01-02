@@ -7,7 +7,7 @@
       "dependencies": {
         "@modelcontextprotocol/node": "^2.1.3",
         "@modelcontextprotocol/server": "^2.6.0",
-        "@n24q02m/hull": "^0.17.2",
+        "@n24q02m/hull": "^0.17.3",
         "@notionhq/client": "^5.35.2",
         "zod": "^4.6.7",
       },
@@ -130,7 +130,7 @@
 
     "@modelcontextprotocol/server": ["@modelcontextprotocol/server@2.6.0", "", { "dependencies": { "@modelcontextprotocol/core": "2.6.0", "@opentelemetry/api": "~1.9.0", "zod": "^4.2.0" } }, "sha512-pNAHpwuJ7EhB70XxG3EQOiRSe7/LMA70OaHzK38xnoUaSl/tVxTlqE2OR3fHDcwJsPyS6wNqLMlT4pvWiG7iFg=="],
 
-    "@n24q02m/hull": ["@n24q02m/hull@0.17.2", "", { "dependencies": { "@modelcontextprotocol/node": "^2.1.2", "@modelcontextprotocol/server": "^2.4.0", "env-paths": "^4.0.0", "smol-toml": "^1.9.0", "zod": "^4.6.7" } }, "sha512-CCFpQlg6J64VauNqkjeZ0r96eJlKnlnRUE6MKX2T4wMaQ41uZa+lKLvP10q1OSQBhwpMN5S6R1vv+02CPxuOmA=="],
+    "@n24q02m/hull": ["@n24q02m/hull@0.17.3", "", { "dependencies": { "@modelcontextprotocol/node": "^2.1.2", "@modelcontextprotocol/server": "^2.4.0", "env-paths": "^4.0.0", "smol-toml": "^1.9.0", "zod": "^4.6.7" } }, "sha512-RH3sCcqmz4Hl/JAy2p/5kRRBXk8FuqsOyPuvtV0Rfgyo9Bx494jx6TG0xiO3crH6yOZgxucfPnvFNB4RuX6h4Q=="],
 
     "@notionhq/client": ["@notionhq/client@5.35.2", "", {}, "sha512-XMAfUEN6u7f2do0cGiychw7Eo5N883Gr8rpnegBIiuORvQV27O9Rm2Y3T0sv7g/qVZd6V1jWD9QDqgcLZqaMZw=="],
 
